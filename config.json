@@ -1,7 +1,7 @@
 {
-  "minVersionCode": 2,
+  "minVersionCode": 1,
   "latestVersionCode": 1,
-  "message": "Test forced update - please update to continue.",
+  "message": "A new version of SimamiaNami is available. Please update to continue.",
   "downloadUrl": "",
   "settings": {
     "rentTemplate": "Habari {tenant}, kodi yako imeisha tangu tarehe {agreementEndDate} unakumbushwa kulipa ili kuepusha usumbufu."
