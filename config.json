@@ -4,6 +4,6 @@
   "message": "A new version of SimamiaNami is available. Please update to continue.",
   "downloadUrl": "",
   "settings": {
-    "rentTemplate": "REMOTE TEST {tenant} {amount} {agreementEndDate}"
+    "rentTemplate": "Habari {tenant}, kodi yako imeisha tangu tarehe {agreementEndDate} unakumbushwa kulipa ili kuepusha usumbufu."
   }
 }
